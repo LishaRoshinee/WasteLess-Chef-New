@@ -1,16 +1,30 @@
-# waste_less_chef_new
+# 🍲 WasteLess Chef
 
-A new Flutter project.
+---
 
-## Getting Started
+## 📖 Overview
+**WasteLess Chef** is a mobile application aimed at reducing food waste for households, restaurants, and organizations.  
+It helps users **track food expiry dates**, **get AI-powered recipe suggestions**, and **coordinate surplus food donations** to nearby NGOs and food banks.  
 
-This project is a starting point for a Flutter application.
+With **OCR & barcode scanning**, **lexical analysis AI**, and **gamified waste monitoring**, WasteLess Chef empowers everyone to make better food management choices.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🌟 Features
+✅ **Multi-Expiry Tracking** – Detect expiry dates automatically via barcode or OCR.  
+✅ **AI-Powered Recipes** – Suggests meals based on available ingredients.  
+✅ **Intelligent Notifications** – Alerts before items expire.  
+✅ **Donation Matchmaking** – Connect surplus food to NGOs/food banks.  
+✅ **Gamified Waste Monitoring** – Track your progress & reduce waste.  
+✅ **Multi-Role Access** – Users, NGOs, Riders, and Admins.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠 Tech Stack
+- **Frontend:** Flutter (Dart)
+- **Backend:** PHP (REST API) with XAMPP
+- **Database:** MySQL
+- **AI Concept:** Lexical Analysis for expiry & recipe matching
+- **Hosting:** Localhost 
+
+---
